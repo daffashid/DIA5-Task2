@@ -16,11 +16,14 @@ export class UserComponent {
     {
       id: 2,
       name: 'Bob',
+    },
+    {
+      id: 3,
+      name: 'Charlie',
     }
   ];
 
-  id: number = 1;
-  goToUserDetail(id: number) {
-    this.router.navigate(['/user', id]);
+  viewUserDetail(userId: number) {
+    this.router.navigate(['/getUser/user', userId]);
   }
 }

@@ -1,1 +1,22 @@
 <p>user-detail works!</p>
+<div *ngIf="user">
+  <h2>Profile Details for {{ user.name }}</h2>
+  
+  <div>
+    <strong>User ID:</strong> <span>{{ user.id }}</span>
+  </div>
+  
+  <div>
+    <strong>Name:</strong> <span>{{ user.name }}</span>
+  </div>
+
+  <div>
+    <strong>Email:</strong> <span>{{ user.email }}</span>
+  </div>
+
+  <div>
+    <strong>Role:</strong> <span>{{ user.role }}</span>
+  </div>
+  
+  <button [routerLink]="['/user']">Back to List</button>
+</div>
